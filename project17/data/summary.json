@@ -1,0 +1,18 @@
+{
+    "mode": "daily",
+    "started_at": "2026-12-07 14:56:08",
+    "seed": 42,
+    "raw_rows": 100000,
+    "clean_rows": 100000,
+    "cleaning_losses": 0,
+    "revenue": 5125899518.7,
+    "segments": {
+        "Низкий": 3334,
+        "Высокий": 3333,
+        "Средний": 3333
+    },
+    "mae": 4878714.46128577,
+    "charts": [
+        "data/forecast.png"
+    ]
+}
